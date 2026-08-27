@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>El Mirador — Restaurante en Barcelona</title>
+<meta name="description" content="El Mirador, restaurante familiar de cocina catalana junto a la Sagrada Família. Arroces, brasa y tapas desde 1989.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="topbar-inner">
+    <a class="topbar-phone" href="tel:+34934508526">+34 934 50 85 26</a>
+    <div class="lang-switch" role="group" aria-label="Idioma">
+      <button type="button" class="lang-btn is-active" data-lang="es">ES</button>
+      <span aria-hidden="true">/</span>
+      <button type="button" class="lang-btn" data-lang="ca">CAT</button>
+      <span aria-hidden="true">/</span>
+      <button type="button" class="lang-btn" data-lang="en">EN</button>
+    </div>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="site-header-inner">
+    <a href="#top" class="logo">
+      <span class="logo-mark">El Mirador</span>
+      <span class="logo-sub" data-i18n="logoSub">Barcelona · Desde 1989</span>
+    </a>
+    <nav class="main-nav" aria-label="Principal">
+      <a href="#historia" data-i18n="navAbout">La casa</a>
+      <a href="#cocina" data-i18n="navMenu">La carta</a>
+      <a href="#galeria" data-i18n="navGallery">Sala</a>
+      <a href="#ubicacion" data-i18n="navLocation">Cómo llegar</a>
+    </nav>
+    <a class="btn btn-primary btn-nav" href="#reservar" data-i18n="navBook">Reservar mesa</a>
+    <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="hero-media">
+      <img src="https://images.unsplash.com/photo-1626074353765-517a681e40be?auto=format&fit=crop&w=1800&q=80" alt="" />
+      <div class="hero-scrim"></div>
+    </div>
+    <div class="hero-content">
+      <p class="eyebrow" data-i18n="heroEyebrow">Tapas, brasa y cocina de cuchara · Junto a la Sagrada Família</p>
+      <h1 data-i18n="heroTitle">De toda la vida, a la brasa y en su punto.</h1>
+      <p class="hero-lede" data-i18n="heroLede">Guisos de casa, carnes a la brasa y tapas de siempre, en el mismo barrio desde 1989. Sin prisas, sin pretensiones — como debe ser.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#reservar" data-i18n="heroCtaPrimary">Reservar mesa</a>
+        <a class="btn btn-ghost-light" href="#cocina" data-i18n="heroCtaSecondary">Ver la carta</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="strip" aria-label="Datos rápidos">
+    <div class="strip-inner">
+      <div class="strip-item">
+        <span class="strip-num">1989</span>
+        <span class="strip-label" data-i18n="stripYear">Abiertos desde</span>
+      </div>
+      <div class="strip-item">
+        <span class="strip-num" data-i18n="stripFamilyNum">3ª generación</span>
+        <span class="strip-label" data-i18n="stripFamilyLabel">Negocio familiar</span>
+      </div>
+      <div class="strip-item">
+        <span class="strip-num" data-i18n="stripRiceNum">Cocina de cuchara</span>
+        <span class="strip-label" data-i18n="stripRiceLabel">Guisos hechos a fuego lento, cada día</span>
+      </div>
+      <div class="strip-item">
+        <span class="strip-num" data-i18n="stripLocNum">Sagrada Família</span>
+        <span class="strip-label" data-i18n="stripLocLabel">A 8 minutos andando</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="historia" class="about">
+    <div class="about-media">
+      <img src="https://images.unsplash.com/photo-1650921220190-e325bad9385e?auto=format&fit=crop&w=1200&q=80" alt="" />
+    </div>
+    <div class="about-content">
+      <p class="eyebrow" data-i18n="aboutEyebrow">La casa</p>
+      <h2 data-i18n="aboutTitle">Un mismo local, un mismo barrio, desde 1989.</h2>
+      <p data-i18n="aboutBody1">El Mirador abrió sus puertas en la calle Sardenya hace más de tres décadas, y desde entonces lo lleva la misma familia. No ha cambiado de dirección, ni de forma de cocinar: fuego de carbón, guisos a fuego lento y una carta que no persigue modas.</p>
+      <p data-i18n="aboutBody2">Es un local de barrio, con las mesas cerca y el ruido de una cocina que no para. Aquí se viene a comer bien, en buena compañía, sin necesidad de reservar tres semanas antes.</p>
+    </div>
+  </section>
+
+  <section class="feature-dish">
+    <div class="feature-dish-content">
+      <p class="eyebrow" data-i18n="dishEyebrow">El plato que todos piden</p>
+      <h2 data-i18n="dishTitle">Rabo de toro</h2>
+      <p data-i18n="dishBody">Es el plato que más se repite en las mesas — y en las opiniones de quienes vuelven. Guisado a fuego lento durante horas, hasta que la carne se deshace sola. Un clásico de cuchara que resume bien lo que somos: cocina de casa, sin prisas.</p>
+      <a class="btn btn-outline" href="#cocina" data-i18n="dishCta">Ver toda la carta</a>
+    </div>
+    <div class="feature-dish-media">
+      <img src="https://images.unsplash.com/photo-1541518763669-27fef04b14ea?auto=format&fit=crop&w=1200&q=80" alt="" />
+    </div>
+  </section>
+
+  <section id="cocina" class="menu-section">
+    <div class="menu-section-head">
+      <p class="eyebrow" data-i18n="menuEyebrow">La carta</p>
+      <h2 data-i18n="menuTitle">Cuchara, brasa, tapas y postres de casa</h2>
+      <p class="menu-section-sub" data-i18n="menuSub">Selección de la carta. Los guisos se cocinan a fuego lento, cada día.</p>
+    </div>
+
+    <div class="menu-grid">
+      <div class="menu-col">
+        <h3 data-i18n="menuCat1">De cuchara</h3>
+        <ul class="menu-list">
+          <li><span data-i18n="d1n">Rabo de toro</span><span class="dots"></span><span>18 €</span></li>
+          <li><span data-i18n="d2n">Fricandó de ternera</span><span class="dots"></span><span>16 €</span></li>
+          <li><span data-i18n="d3n">Estofado de la casa</span><span class="dots"></span><span>15 €</span></li>
+          <li><span data-i18n="d4n">Sopa de picadillo</span><span class="dots"></span><span>7 €</span></li>
+        </ul>
+      </div>
+      <div class="menu-col">
+        <h3 data-i18n="menuCat2">A la brasa</h3>
+        <ul class="menu-list">
+          <li><span data-i18n="d5n">Entrecot de ternera</span><span class="dots"></span><span>21 €</span></li>
+          <li><span data-i18n="d6n">Costillas a la brasa</span><span class="dots"></span><span>17 €</span></li>
+          <li><span data-i18n="d7n">Pollo de payés a la brasa</span><span class="dots"></span><span>15 €</span></li>
+          <li><span data-i18n="d8n">Chuletillas de cordero</span><span class="dots"></span><span>18 €</span></li>
+        </ul>
+      </div>
+      <div class="menu-col">
+        <h3 data-i18n="menuCat3">Tapas de la casa</h3>
+        <ul class="menu-list">
+          <li><span data-i18n="d9n">Calamares a la romana</span><span class="dots"></span><span>14 €</span></li>
+          <li><span data-i18n="d10n">Pan con tomate y jamón</span><span class="dots"></span><span>9 €</span></li>
+          <li><span data-i18n="d11n">Croquetas de la abuela</span><span class="dots"></span><span>8 €</span></li>
+          <li><span data-i18n="d12n">Pimientos de Padrón</span><span class="dots"></span><span>7 €</span></li>
+        </ul>
+      </div>
+      <div class="menu-col">
+        <h3 data-i18n="menuCat4">Postres caseros</h3>
+        <ul class="menu-list">
+          <li><span data-i18n="d13n">Tarta de queso</span><span class="dots"></span><span>6 €</span></li>
+          <li><span data-i18n="d14n">Carrot cake</span><span class="dots"></span><span>6 €</span></li>
+          <li><span data-i18n="d15n">Tartaletas de frambuesa</span><span class="dots"></span><span>5 €</span></li>
+          <li><span data-i18n="d16n">Bombones de la casa</span><span class="dots"></span><span>5 €</span></li>
+        </ul>
+      </div>
+    </div>
+    <p class="menu-note" data-i18n="menuNote">Precios orientativos, sujetos a la carta del día. Consulta alérgenos con el equipo de sala.</p>
+  </section>
+
+  <section id="galeria" class="gallery">
+    <div class="gallery-head">
+      <p class="eyebrow" data-i18n="galleryEyebrow">De la cocina</p>
+      <h2 data-i18n="galleryTitle">Lo que más se pide en las mesas</h2>
+    </div>
+    <div class="gallery-grid">
+      <figure><img src="https://images.unsplash.com/photo-1603133872575-9989ab68d24c?auto=format&fit=crop&w=900&q=80" alt=""><figcaption data-i18n="galCal">Calamares a la romana</figcaption></figure>
+      <figure><img src="https://images.unsplash.com/photo-1626235431366-01a519fd3e14?auto=format&fit=crop&w=900&q=80" alt=""><figcaption data-i18n="galPimientos">Pimientos de Padrón</figcaption></figure>
+      <figure><img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=80" alt=""><figcaption data-i18n="galCostillas">Costillas a la brasa</figcaption></figure>
+      <figure><img src="https://images.unsplash.com/photo-1695088957420-c3b97d1f1138?auto=format&fit=crop&w=900&q=80" alt=""><figcaption data-i18n="galPostre">Tarta de queso casera</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="reservar" class="reserve">
+    <div class="reserve-inner">
+      <p class="eyebrow eyebrow-light" data-i18n="reserveEyebrow">Reservas</p>
+      <h2 data-i18n="reserveTitle">Te guardamos mesa</h2>
+      <p class="reserve-lede" data-i18n="reserveLede">La forma más rápida de reservar es por teléfono. También puedes escribirnos y te confirmamos en el día.</p>
+
+      <div class="reserve-columns">
+        <a class="reserve-call" href="tel:+34934508526">
+          <span class="reserve-call-label" data-i18n="reserveCallLabel">Llamar ahora</span>
+          <span class="reserve-call-number">+34 934 50 85 26</span>
+        </a>
+
+        <form class="reserve-form" id="reserve-form">
+          <div class="form-row">
+            <label for="r-name" data-i18n="formName">Nombre</label>
+            <input id="r-name" name="name" type="text" required>
+          </div>
+          <div class="form-row form-row-split">
+            <div>
+              <label for="r-date" data-i18n="formDate">Fecha</label>
+              <input id="r-date" name="date" type="date" required>
+            </div>
+            <div>
+              <label for="r-time" data-i18n="formTime">Hora</label>
+              <input id="r-time" name="time" type="time" required>
+            </div>
+          </div>
+          <div class="form-row form-row-split">
+            <div>
+              <label for="r-people" data-i18n="formPeople">Comensales</label>
+              <input id="r-people" name="people" type="number" min="1" max="20" value="2" required>
+            </div>
+            <div>
+              <label for="r-phone" data-i18n="formPhone">Teléfono</label>
+              <input id="r-phone" name="phone" type="tel" required>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block" data-i18n="formSubmit">Solicitar reserva</button>
+          <p class="form-note" data-i18n="formNote">Te confirmamos por teléfono en el mismo día.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section id="ubicacion" class="location">
+    <div class="location-info">
+      <p class="eyebrow" data-i18n="locEyebrow">Cómo llegar</p>
+      <h2 data-i18n="locTitle">Carrer de Sardenya, 380</h2>
+      <dl class="location-details">
+        <div>
+          <dt data-i18n="locAddressLabel">Dirección</dt>
+          <dd>Carrer de Sardenya, 380, 08025 Barcelona</dd>
+        </div>
+        <div>
+          <dt data-i18n="locPhoneLabel">Teléfono</dt>
+          <dd><a href="tel:+34934508526">+34 934 50 85 26</a></dd>
+        </div>
+        <div>
+          <dt data-i18n="locHoursLabel">Horario</dt>
+          <dd data-i18n="locHoursValue">Todos los días, 12:00–17:00 y 20:00–24:00</dd>
+        </div>
+        <div>
+          <dt data-i18n="locMetroLabel">Metro</dt>
+          <dd data-i18n="locMetroValue">Sagrada Família (L2 / L5), 8 min a pie</dd>
+        </div>
+      </dl>
+      <a class="btn btn-outline" href="https://maps.app.goo.gl/c3R4S6w6UFQTcrRu9" target="_blank" rel="noopener" data-i18n="locCta">Cómo llegar en Google Maps</a>
+    </div>
+    <div class="location-map">
+      <iframe
+        title="El Mirador — mapa"
+        src="https://www.google.com/maps?q=Carrer+de+Sardenya+380+Barcelona&output=embed"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <div class="footer-brand">
+      <span class="logo-mark">El Mirador</span>
+      <p data-i18n="footerTag">Cocina catalana junto a la Sagrada Família, desde 1989.</p>
+    </div>
+    <div class="footer-cols">
+      <div>
+        <h4 data-i18n="footerVisitTitle">Visítanos</h4>
+        <p>Carrer de Sardenya, 380<br>08025 Barcelona</p>
+        <p><a href="tel:+34934508526">+34 934 50 85 26</a></p>
+      </div>
+      <div>
+        <h4 data-i18n="footerHoursTitle">Horario</h4>
+        <p data-i18n="locHoursValue">Todos los días, 12:00–17:00 y 20:00–24:00</p>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 El Mirador. <span data-i18n="footerRights">Todos los derechos reservados.</span></p>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
